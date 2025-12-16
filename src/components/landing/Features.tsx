@@ -2,7 +2,7 @@
 import { Zap, Users, BarChart3 } from "lucide-react";
 
 const Features = () => {
-  // Feature data configuration
+  
   const features = [
     {
       icon: Zap,
@@ -33,7 +33,7 @@ const Features = () => {
   return (
     <section id="features" className="section-padding bg-section-alt">
       <div className="container-custom">
-        {/* Section header */}
+       
         <div className="text-center max-w-2xl mx-auto mb-16">
           {/* <span className="inline-block text-sm font-semibold text-primary uppercase tracking-wider mb-4">
             Features
@@ -56,14 +56,14 @@ const Features = () => {
               key={feature.title}
               className={`group relative bg-card rounded-2xl p-8 border border-border shadow-soft card-hover animate-fade-in-delay-${index + 1}`}
             >
-              {/* Gradient background on hover */}
+           
               <div
                 className={`absolute inset-0 rounded-2xl bg-gradient-to-br ${feature.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`}
               />
 
-              {/* Content */}
+             
               <div className="relative z-10">
-                {/* Icon container */}
+               
                 <div
                   className={`w-14 h-14 rounded-xl bg-${feature.color}/10 flex items-center justify-center mb-6 transition-transform duration-300 group-hover:scale-110`}
                   style={{
@@ -76,12 +76,12 @@ const Features = () => {
                   />
                 </div>
 
-                {/* Title */}
+              
                 <h3 className="text-xl font-bold text-foreground mb-3">
                   {feature.title}
                 </h3>
 
-                {/* Description */}
+               
                 <p className="text-muted-foreground leading-relaxed">
                   {feature.description}
                 </p>

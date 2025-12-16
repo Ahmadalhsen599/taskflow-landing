@@ -21,25 +21,25 @@ import Footer from "@/components/landing/Footer";
 const Index = () => {
   return (
     <div className="min-h-screen bg-background">
-      {/* Fixed navigation header */}
+    
       <Header />
 
-      {/* Main content */}
+     
       <main>
-        {/* Hero: Main headline, description, CTAs */}
+       
         <Hero />
 
-        {/* Features: 3 core product features */}
+       
         <Features />
 
-        {/* How It Works: 3-step process explanation */}
+        
         <HowItWorks />
 
-        {/* Testimonial: Client feedback section */}
+        
         <Testimonial />
       </main>
 
-      {/* Footer: Links and copyright */}
+     
       <Footer />
     </div>
   );

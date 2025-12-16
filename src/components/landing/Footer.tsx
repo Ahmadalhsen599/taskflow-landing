@@ -7,10 +7,10 @@ const Footer = () => {
     <footer className="bg-foreground text-primary-foreground">
       <div className="container-custom py-12 md:py-16">
 
-        {/* Main footer content */}
+       
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
 
-          {/* Brand */}
+        
           <div>
             <a href="#" className="flex items-center gap-2 mb-4">
               <div className="w-9 h-9 rounded-lg bg-primary flex items-center justify-center">
@@ -26,7 +26,7 @@ const Footer = () => {
             </p>
           </div>
 
-          {/* Product */}
+          
           <div>
             <h4 className="text-sm font-semibold mb-4" id="footer-title">Product</h4>
             <ul className="space-y-3 text-sm">
@@ -36,7 +36,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Company */}
+         
           <div>
             <h4 className="text-sm font-semibold mb-4" id="footer-title">Company</h4>
             <ul className="space-y-3 text-sm">
@@ -45,7 +45,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* Legal */}
+         
           <div>
             <h4 className="text-sm font-semibold mb-4" id="footer-title">Legal</h4>
             <ul className="space-y-3 text-sm">
@@ -55,10 +55,10 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Divider */}
+       
         <div className="h-px bg-primary-foreground/10 mb-6" />
 
-        {/* Bottom section */}
+        
         <div id="copy-right" className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-primary-foreground/50">
           <span>
             © {currentYear} TaskFlow. All rights reserved.

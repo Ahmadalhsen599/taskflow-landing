@@ -30,25 +30,25 @@ const Hero = () => {
 
       <div className="container-custom">
         <div className="max-w-4xl mx-auto text-center">
-          {/* Trust badge */}
+          
           <span className="span1">
 
           </span>
 
-          {/* Main headline */}
+       
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-foreground leading-tight mb-6 animate-fade-in-up">
             Manage Tasks
             <br />
             <span className="gradient-text" id="next">Effortlessly</span>
           </h1>
 
-          {/* Description */}
+         
           <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 animate-fade-in-delay-1">
             Streamline your workflow, boost productivity, and never miss a deadline. 
             TaskFlow helps teams collaborate seamlessly and ship faster.
           </p>
 
-          {/* CTA Buttons */}
+          
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10 animate-fade-in-delay-2">
             <Button variant="hero" className="w-full sm:w-auto group">
               Get Started Free
@@ -60,7 +60,7 @@ const Hero = () => {
             </Button>
           </div>
 
-          {/* Benefits list */}
+       
           <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-muted-foreground animate-fade-in-delay-3">
             {benefits.map((benefit) => (
               <div key={benefit} className="flex items-center gap-2">
@@ -71,25 +71,25 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* Hero Image/Dashboard Preview */}
+       
         <div className="mt-16 md:mt-20 animate-fade-in-delay-3">
           <div className="relative mx-auto max-w-5xl">
-            {/* Shadow and glow effects */}
+           
             <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-10 pointer-events-none" />
             
-            {/* Mock dashboard card */}
+            
             <div className="relative bg-card rounded-2xl border border-border shadow-medium overflow-hidden">
-              {/* Window controls */}
+             
               <div className="flex items-center gap-2 px-4 py-3 border-b border-border bg-muted/30">
                 <div className="w-3 h-3 rounded-full bg-destructive/60" />
                 <div className="w-3 h-3 rounded-full bg-star/60" />
                 <div className="w-3 h-3 rounded-full bg-feature-3/60" />
               </div>
               
-              {/* Dashboard content mock */}
+             
               <div className="p-6 md:p-8">
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                  {/* Stats cards */}
+                 
                   {[
                     { label: "Tasks Completed", value: "247", change: "+12%" },
                     { label: "In Progress", value: "34", change: "+5%" },
@@ -108,7 +108,7 @@ const Hero = () => {
                   ))}
                 </div>
                 
-                {/* Task list mock */}
+                
                 <div className="space-y-3">
                   {[
                     { title: "Design new landing page", status: "completed", priority: "high" },
